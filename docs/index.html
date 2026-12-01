@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rankshift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>rankshift</h1>
+    <p class="lead">A read-only brief of how a Bittensor subnet's public metagraph changed. Fetch two snapshots, then see who entered or left, whose emission moved, which validator permits flipped, and which uids share identical public scores. It does not set weights or spend TAO.</p>
+
+    <h2>Live testnet snapshot</h2>
+    <p>Fetched from the official public testnet with the Bittensor Python SDK. No wallet and no stake were used. This page only displays the recorded snapshot; it does not open a chain connection from your browser.</p>
+    <dl id="live" class="dash"></dl>
+    <table id="top"><thead><tr><th>UID</th><th>Emission</th><th>Validator permit</th></tr></thead><tbody></tbody></table>
+    <p id="live-note" class="note"></p>
+
+    <h2>Worked example (fixture, not live)</h2>
+    <p>The brief below is computed from the repository fixtures, so the tests and this example stay in lockstep. It is not a live chain diff.</p>
+    <pre id="brief" class="out"></pre>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
