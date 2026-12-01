@@ -1,0 +1,95 @@
+{
+  "network": "test",
+  "endpoint": "wss://test.finney.opentensor.ai:443",
+  "netuid": 1,
+  "block": 8564415,
+  "fetched_at": "2026-12-01T08:54:44.731651+00:00",
+  "sdk": "11.3.7",
+  "subnet": {
+    "name": "apex",
+    "symbol": "\u03b1",
+    "tempo": 99,
+    "owner_hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+    "num_uids": 256
+  },
+  "counts": {
+    "neurons": 256,
+    "validators": 129,
+    "active": 0,
+    "incentive_nonzero": 0,
+    "emission_nonzero": 256
+  },
+  "top_emission": [
+    {
+      "uid": 77,
+      "hotkey": "5GrwvaEF5zXb26Fz9rcQpDWS57CtERHpNehXCPcNoHGKutQY",
+      "emission": 34.383317082,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 150,
+      "hotkey": "5ExkEK257NQ92LpvfE62pxcEtMXqi4FLkNL6UTYrCkTHak9J",
+      "emission": 15.257501244,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 100,
+      "hotkey": "5E7NahRhasrbzdiy9ET9Uau8jBPWisvYzZNbrEmf2kCsnYqN",
+      "emission": 12.929947696,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 0,
+      "hotkey": "5DSL6RqG33yhd8ECwdNwHPb3gvdsqf5SEqYvw9ncc8KvmiFG",
+      "emission": 3.985918597,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 103,
+      "hotkey": "5GeZk5v8JPwNE8CVXrSLkkPnEE1UpBvfuqApBALS7SLPmh1i",
+      "emission": 1.672899296,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 181,
+      "hotkey": "5CMLyRReTBsb9sMdmE14pSpmEEAwWU4WE2ADRABFEn2ahgke",
+      "emission": 1.249837479,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 105,
+      "hotkey": "5DoM9NpEv3WHpYFc2AyHd6j5w7PYuZgvvVQ7ftPbAh5nq8hL",
+      "emission": 1.249602744,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 106,
+      "hotkey": "5CFieaofU7mPNrxpqa66DuAeiLXQvQ6DKnM1qcsnnUVwQTvv",
+      "emission": 1.036507724,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 81,
+      "hotkey": "5CoHCFWusD51k65TkWiGVDhVT2U3CebwfVPyH55nCHRouTLh",
+      "emission": 0.996445423,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    },
+    {
+      "uid": 139,
+      "hotkey": "5CvwNkpqcsg9FtfexGvr3c5Jp5nQVDnzFR6kFXoHq5prvBv7",
+      "emission": 0.871066636,
+      "emission_unit": "\u03b1",
+      "validator_permit": true
+    }
+  ],
+  "note": "Live public testnet read with bittensor==11.3.7, no wallet and no stake. On this snapshot every published incentive, rank, trust and consensus value is 0. Emission and stake are populated. That is the chain data, not a display error."
+}

@@ -1,0 +1,169 @@
+{
+  "network": "test",
+  "netuid": 1,
+  "before_block": 100,
+  "after_block": 200,
+  "before_fetched_at": "2026-12-01T00:00:00+00:00",
+  "after_fetched_at": "2026-12-01T01:00:00+00:00",
+  "counts": {
+    "before": 4,
+    "after": 5,
+    "entered": 2,
+    "exited": 1,
+    "validators_after": 2
+  },
+  "entered_uids": [
+    4,
+    5
+  ],
+  "exited_uids": [
+    1
+  ],
+  "permit_gained": [
+    2
+  ],
+  "permit_lost": [],
+  "top_incentive_movers": [
+    {
+      "uid": 2,
+      "hotkey": "HK2",
+      "incentive_delta": 0.15,
+      "rank_delta": 0.15,
+      "trust_delta": 0.2,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.25,
+      "rank_after": 0.25,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    },
+    {
+      "uid": 0,
+      "hotkey": "HK0",
+      "incentive_delta": -0.050000000000000044,
+      "rank_delta": -0.020000000000000018,
+      "trust_delta": 0.0,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.35,
+      "rank_after": 0.38,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    },
+    {
+      "uid": 3,
+      "hotkey": "HK3",
+      "incentive_delta": 0.0,
+      "rank_delta": 0.0,
+      "trust_delta": 0.0,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.05,
+      "rank_after": 0.05,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    }
+  ],
+  "top_rank_movers": [
+    {
+      "uid": 2,
+      "hotkey": "HK2",
+      "incentive_delta": 0.15,
+      "rank_delta": 0.15,
+      "trust_delta": 0.2,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.25,
+      "rank_after": 0.25,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    },
+    {
+      "uid": 0,
+      "hotkey": "HK0",
+      "incentive_delta": -0.050000000000000044,
+      "rank_delta": -0.020000000000000018,
+      "trust_delta": 0.0,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.35,
+      "rank_after": 0.38,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    },
+    {
+      "uid": 3,
+      "hotkey": "HK3",
+      "incentive_delta": 0.0,
+      "rank_delta": 0.0,
+      "trust_delta": 0.0,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.05,
+      "rank_after": 0.05,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    }
+  ],
+  "top_emission_movers": [
+    {
+      "uid": 0,
+      "hotkey": "HK0",
+      "incentive_delta": -0.050000000000000044,
+      "rank_delta": -0.020000000000000018,
+      "trust_delta": 0.0,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.35,
+      "rank_after": 0.38,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    },
+    {
+      "uid": 2,
+      "hotkey": "HK2",
+      "incentive_delta": 0.15,
+      "rank_delta": 0.15,
+      "trust_delta": 0.2,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.25,
+      "rank_after": 0.25,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    },
+    {
+      "uid": 3,
+      "hotkey": "HK3",
+      "incentive_delta": 0.0,
+      "rank_delta": 0.0,
+      "trust_delta": 0.0,
+      "consensus_delta": 0.0,
+      "incentive_after": 0.05,
+      "rank_after": 0.05,
+      "emission_delta": 0.0,
+      "emission_after": 0.0,
+      "emission_rao_delta": 0
+    }
+  ],
+  "identical_score_groups": [
+    {
+      "keys": [
+        "incentive",
+        "rank",
+        "trust"
+      ],
+      "values": {
+        "incentive": 0.05,
+        "rank": 0.05,
+        "trust": 0.1
+      },
+      "uids": [
+        3,
+        4
+      ],
+      "count": 2
+    }
+  ],
+  "note": "Identical public scores are an observation from the published metagraph. They are not proof of weight-copying, collusion, or any other offence."
+}
